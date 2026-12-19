@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b12">
+  <title>Log in — 1ndex</title>
+  <link rel="stylesheet" href="store.css">
+</head>
+<body class="auth-page">
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="1ndex home">
+      <span class="brand-mark" aria-hidden="true">1N</span>
+      <span>1ndex</span>
+    </a>
+    <a class="text-link back-link" href="index.html"><span aria-hidden="true">←</span> Back to shop</a>
+  </header>
+
+  <main class="auth-main">
+    <aside class="auth-art login-art" aria-hidden="true">
+      <span class="auth-star">✦</span>
+      <span class="auth-figure"><img src="figure-placeholder.svg" alt=""></span>
+      <span class="auth-art-label">YOUR COLLECTION<br>IS WAITING</span>
+    </aside>
+    <section class="auth-card" aria-labelledby="login-title">
+      <p class="eyebrow">WELCOME BACK, COLLECTOR</p>
+      <h1 id="login-title">Log in</h1>
+      <p class="auth-intro">Pick up where your collection left off.</p>
+      <form class="account-form" data-auth-mode="login">
+        <label for="email">Email address</label>
+        <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" autocomplete="current-password" placeholder="Your password" required>
+        <button class="button form-button" type="submit">Log in <span aria-hidden="true">→</span></button>
+        <p class="form-message" aria-live="polite"></p>
+      </form>
+      <p class="auth-switch">New to the shelf? <a href="signin.html">Create an account</a></p>
+    </section>
+  </main>
+
+  <script type="module" src="auth.js"></script>
+</body>
+</html>

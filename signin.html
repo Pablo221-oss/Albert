@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b12">
+  <title>Join 1ndex</title>
+  <link rel="stylesheet" href="store.css">
+</head>
+<body class="auth-page">
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="1ndex home">
+      <span class="brand-mark" aria-hidden="true">1N</span>
+      <span>1ndex</span>
+    </a>
+    <a class="text-link back-link" href="index.html"><span aria-hidden="true">←</span> Back to shop</a>
+  </header>
+
+  <main class="auth-main">
+    <aside class="auth-art signin-art" aria-hidden="true">
+      <span class="auth-star">✧</span>
+      <span class="auth-figure"><img src="figure-placeholder.svg" alt=""></span>
+      <span class="auth-art-label">MAKE ROOM<br>FOR WONDER</span>
+    </aside>
+    <section class="auth-card" aria-labelledby="signin-title">
+      <p class="eyebrow">A SHELF OF YOUR OWN</p>
+      <h1 id="signin-title">Join the club</h1>
+      <p class="auth-intro">Create an account and start your collection.</p>
+      <form class="account-form" data-auth-mode="register">
+        <label for="name">Your name</label>
+        <input id="name" name="name" type="text" autocomplete="name" placeholder="Collector name" required>
+        <label for="email">Email address</label>
+        <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+        <label for="password">Create a password</label>
+        <input id="password" name="password" type="password" autocomplete="new-password" placeholder="At least 8 characters" minlength="8" required>
+        <button class="button form-button" type="submit">Create account <span aria-hidden="true">→</span></button>
+        <p class="form-message" aria-live="polite"></p>
+      </form>
+      <p class="auth-switch">Already have an account? <a href="login.html">Log in</a></p>
+    </section>
+  </main>
+
+  <script type="module" src="auth.js"></script>
+</body>
+</html>
